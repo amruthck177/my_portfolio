@@ -1,0 +1,183 @@
+{
+  "person": {
+    "name": "Amruth CK",
+    "title": "AI/ML Student & Software Developer",
+    "bio": "AI/ML undergraduate at Yenepoya Institute of Technology, building practical software systems and exploring intelligent technologies to solve real-world problems.",
+    "cgpa": "7.74",
+    "cgpaScale": 10,
+    "institution": "Yenepoya Institute of Technology",
+    "degree": "B.Tech in Artificial Intelligence & Machine Learning",
+    "period": "2024–2028",
+    "currentlyLearning": ["Machine Learning", "Deep Learning"],
+    "links": {
+      "github": "https://github.com/amruthck177",
+      "linkedin": "https://www.linkedin.com/in/amruthck22",
+      "leetcode": "https://leetcode.com/u/AMRUTHCK/",
+      "email": "amruthck123@gmail.com"
+    }
+  },
+  "education": [
+    {
+      "level": "B.Tech – Artificial Intelligence & Machine Learning",
+      "institution": "Yenepoya Institute of Technology",
+      "period": "2024–2028",
+      "score": "7.74 CGPA / 10",
+      "status": "In Progress"
+    },
+    {
+      "level": "Class XII (Higher Secondary)",
+      "score": "92.48%",
+      "status": "Completed"
+    },
+    {
+      "level": "Class X (Secondary)",
+      "score": "92.64%",
+      "status": "Completed"
+    }
+  ],
+  "projects": [
+    {
+      "id": "agentflow",
+      "title": "AgentFlow AI",
+      "tag": "Agentic AI · Full Stack",
+      "status": "Completed",
+      "overview": "A visual agentic workflow platform that converts natural-language instructions into executable workflows. Orchestrates multi-agent execution graphs, task decomposition, and real-time state synchronization.",
+      "problem": "Building autonomous multi-agent pipelines requires fragile boilerplate glue code and complex state persistence machines that non-technical users cannot audit or modify.",
+      "solution": "A visual node canvas that dynamically maps LLM reasoning steps into executable LangGraph state machines with Redis message queues and WebSocket streaming.",
+      "keyFeatures": [
+        "Visual workflow design canvas",
+        "Natural language to execution graph conversion",
+        "Multi-agent orchestration with LangGraph",
+        "Real-time WebSocket state streaming",
+        "Redis-based task message brokering"
+      ],
+      "techStack": ["JavaScript", "TypeScript", "React", "Node.js", "LangChain", "LangGraph", "MongoDB", "Redis", "Socket.IO"],
+      "github": "https://github.com/amruthck177/agentflow_ai",
+      "githubHandle": "amruthck177/agentflow_ai"
+    },
+    {
+      "id": "campusredressal",
+      "title": "CampusRedressal",
+      "tag": "Full Stack · Campus Platform",
+      "status": "Completed",
+      "overview": "A role-based campus grievance management platform for submitting, tracking, managing, and resolving campus issues with verified escalation flows.",
+      "problem": "Campus grievance submissions were unorganized, lacking traceable ticketing and suffering from delayed accountability between students and administration.",
+      "solution": "An authenticated role-based system with administrative audit trails, SLA escalation queues, and real-time status notifications.",
+      "keyFeatures": [
+        "Role-based access control (Student / Admin)",
+        "Grievance submission & real-time tracking",
+        "SLA escalation queues",
+        "Administrative audit trails",
+        "JWT-secured authentication"
+      ],
+      "techStack": ["JavaScript", "React", "Node.js", "Express", "MongoDB", "JWT"],
+      "github": "https://github.com/amruthck177/CampusRedressal",
+      "githubHandle": "amruthck177/CampusRedressal"
+    },
+    {
+      "id": "tradedesk",
+      "title": "TradeDesk",
+      "tag": "AI-Assisted · Full Stack",
+      "status": "Completed",
+      "overview": "An AI-assisted field operations platform supporting voice-driven data capture, automated estimates and invoicing, customer management, and technician service tracking.",
+      "problem": "Field service technicians lose billable hours manually drafting job tickets and calculating estimates while working on-site.",
+      "solution": "Voice-guided capture pipelines that convert technician audio memos into structured work orders, itemized invoices, and customer updates.",
+      "keyFeatures": [
+        "Voice-driven job data capture",
+        "Automated work order generation",
+        "Invoice & estimate automation",
+        "Customer relationship management",
+        "Technician service tracking"
+      ],
+      "techStack": ["JavaScript", "React", "Node.js", "AI / Voice Interfaces"],
+      "github": "https://github.com/amruthck177/trade_desk",
+      "githubHandle": "amruthck177/trade_desk"
+    },
+    {
+      "id": "slotsync",
+      "title": "SlotSync",
+      "tag": "Optimization · Python",
+      "status": "Completed",
+      "overview": "A constraint-based college timetable generator using hard and soft scheduling constraints to resolve faculty, hall, and student period conflicts simultaneously.",
+      "problem": "Manual university timetable scheduling encounters combinatorial explosion with overlapping faculty commitments, room capacity boundaries, and batch clashes.",
+      "solution": "Google OR-Tools CP-SAT solver in Python finds optimal non-conflicting schedules adhering to strict faculty workloads and room assignments.",
+      "keyFeatures": [
+        "CP-SAT constraint satisfaction solver",
+        "Hard & soft constraint modeling",
+        "Faculty workload optimization",
+        "Room & batch conflict resolution",
+        "Flask API with schedule export"
+      ],
+      "techStack": ["Python", "Flask", "OR-Tools CP-SAT", "SQLite", "JavaScript"],
+      "github": "https://github.com/amruthck177/SlotSync",
+      "githubHandle": "amruthck177/SlotSync"
+    },
+    {
+      "id": "groundtruth",
+      "title": "GroundTruth",
+      "tag": "Geospatial · Data Systems",
+      "status": "Completed",
+      "overview": "A geospatial crop-insurance evidence platform for capturing field evidence, validating coordinate metadata, and comparing against external yield estimates.",
+      "problem": "Agricultural crop loss verification suffers from fraudulent claims, uncalibrated field estimates, and lack of geotagged evidence verification.",
+      "solution": "A coordinate-validated evidence portal integrating geospatial bounding polygons with external yield datasets to audit farmer claims.",
+      "keyFeatures": [
+        "Geotagged field evidence capture",
+        "Coordinate bounding polygon validation",
+        "External yield dataset comparison",
+        "Claim verification pipeline",
+        "Geospatial data processing"
+      ],
+      "techStack": ["TypeScript", "Geospatial / Data Systems"],
+      "github": "https://github.com/amruthck177/GroundTruth",
+      "githubHandle": "amruthck177/GroundTruth"
+    }
+  ],
+  "planned": [
+    {
+      "id": "pulseforge",
+      "title": "PulseForge",
+      "tag": "Healthcare · Systems",
+      "status": "Planned / Building Next",
+      "description": "Intelligent Emergency Ambulance Dispatch & Coordination Platform. Architecting dynamic route recalculation, hospital telemetry handover, and priority dispatch queues based on patient acuity metrics.",
+      "progress": "Architecture & System Flow Specification"
+    },
+    {
+      "id": "diabetic-retinopathy",
+      "title": "AI-Based Diabetic Retinopathy Screening",
+      "tag": "Computer Vision · Healthcare",
+      "status": "Planned / Building Next",
+      "description": "Early detection clinical decision support prototype using computer vision to analyze retinal fundus imaging for microaneurysms and lesions.",
+      "progress": "Dataset Exploration & Literature Review"
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "Java", "C", "JavaScript", "TypeScript"],
+    "webFrameworks": ["React", "Django", "Node.js", "Express"],
+    "databases": ["SQL", "MongoDB", "SQLite"],
+    "tools": ["Git", "GitHub"],
+    "currentlyLearning": ["Machine Learning", "Deep Learning"]
+  },
+  "certifications": [
+    { "title": "AI Data Engineer Certification", "issuer": "Bravynex Engineering", "grade": "A+", "status": "Verified" },
+    { "title": "Tata GenAI-Powered Data Analytics Job Simulation", "issuer": "Tata Group × Forage", "status": "Completed" },
+    { "title": "Generative AI: Build Your Own Generative AI Model", "issuer": "NxtWave", "status": "Completed" },
+    { "title": "AI Workflows & Automation Workshop", "issuer": "NxtWave × Make Academic Alliance", "status": "Completed" },
+    { "title": "Git & Version Control Training", "issuer": "Spoken Tutorial / IIT Bombay", "status": "Completed" },
+    { "title": "Python Basics", "issuer": "Unstop", "status": "Completed" },
+    { "title": "R Programming", "issuer": "Spoken Tutorial / IIT Bombay", "status": "Completed" },
+    { "title": "XPM 4.0 Fundamentals", "issuer": "Core Program", "status": "Completed" },
+    { "title": "AI Tools Workshop", "issuer": "be10x", "status": "Completed" }
+  ],
+  "achievements": [
+    {
+      "title": "OpenLoop 2026 Hackathon Participant",
+      "organizer": "Yenepoya School of Engineering & Technology",
+      "date": "April 2026",
+      "type": "Competitive Hackathon"
+    }
+  ],
+  "resume": {
+    "filename": "Amruth_CK_Resume_2Page.docx",
+    "url": "/Amruth_CK_Resume.docx"
+  }
+}
