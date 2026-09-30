@@ -4,6 +4,8 @@
 const { GoogleGenerativeAI } = require('@google/generative-ai');
 const fs = require('fs');
 const path = require('path');
+const { responseCache } = require('../utils/cache');
+const { sanitizeMessage } = require('../utils/sanitize');
 
 // ── Profile: loaded once at startup ─────────────────────────────────────────
 let profile = {};
@@ -94,6 +96,20 @@ async function streamChatResponse({ message, history = [], onChunk, onDone }) {
     throw new Error('GEMINI_API_KEY is not configured in .env');
   }
 
+  // Sanitize input
+  const safeMessage = sanitizeMessage(message);
+  if (!safeMessage) throw new Error('Empty message after sanitization');
+
+  // Cache hit: skip API call for repeat questions (single-turn only)
+  if (history.length === 0) {
+    const cached = responseCache.get(safeMessage);
+    if (cached) {
+      if (typeof onChunk === 'function') onChunk(cached.text);
+      if (typeof onDone === 'function') onDone(cached);
+      return cached;
+    }
+  }
+
   const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
   const model = genAI.getGenerativeModel({
     model: process.env.GEMINI_MODEL || 'gemini-3.8-flash',
@@ -107,7 +123,7 @@ async function streamChatResponse({ message, history = [], onChunk, onDone }) {
   const chat = model.startChat({ history: toGeminiHistory(history) });
 
   let fullText = '';
-  const result = await chat.sendMessageStream(message);
+  const result = await chat.sendMessageStream(safeMessage);
 
   for await (const chunk of result.stream) {
     const chunkText = chunk.text();
@@ -116,6 +132,12 @@ async function streamChatResponse({ message, history = [], onChunk, onDone }) {
   }
 
   const structured = parseStructured(fullText);
+
+  // Cache single-turn responses for 60 s
+  if (history.length === 0) {
+    responseCache.set(safeMessage, structured);
+  }
+
   if (typeof onDone === 'function') onDone(structured);
   return structured;
 }
