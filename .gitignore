@@ -1,0 +1,8 @@
+.tmp.driveupload/
+*.lnk
+desktop.ini
+Thumbs.db
+node_modules/
+.env
+.env.*
+!.env.example
